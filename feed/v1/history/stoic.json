@@ -86,5 +86,13 @@
   "highlight": "stops fighting you",
   "credit": "After Epictetus",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-11-29",
+  "no": 10,
+  "text": "You cannot control the storm, but you can choose to stand steady within it.",
+  "highlight": "stand steady within it",
+  "credit": "After Marcus Aurelius",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

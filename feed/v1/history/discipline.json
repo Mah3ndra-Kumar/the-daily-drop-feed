@@ -86,5 +86,13 @@
   "highlight": "small thing you finish",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-11-29",
+  "no": 10,
+  "text": "You will not always feel like it. Do it anyway, and the feeling will follow.",
+  "highlight": "Do it anyway",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

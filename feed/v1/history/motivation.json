@@ -86,5 +86,13 @@
   "highlight": "hand you extend",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-11-29",
+  "no": 10,
+  "text": "You do not have to want it. You have to start it, and the wanting comes after.",
+  "highlight": "start it",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

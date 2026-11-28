@@ -86,5 +86,13 @@
   "highlight": "rare event",
   "credit": "Idea from The Black Swan by Nassim Nicholas Taleb",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-11-29",
+  "no": 10,
+  "text": "Every habit follows a loop: cue, routine, reward. To change it, keep the cue and reward, replace only the routine.",
+  "highlight": "replace only the routine",
+  "credit": "Idea from The Power of Habit by Charles Duhigg",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

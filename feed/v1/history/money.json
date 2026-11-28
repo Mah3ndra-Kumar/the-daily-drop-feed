@@ -86,5 +86,13 @@
   "highlight": "buys your future freedom",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-11-29",
+  "no": 10,
+  "text": "Own fewer things, but let each one outlast the urge that bought it.",
+  "highlight": "outlast the urge",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

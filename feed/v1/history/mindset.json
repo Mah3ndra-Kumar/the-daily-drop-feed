@@ -86,5 +86,13 @@
   "highlight": "slower voice",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-11-29",
+  "no": 10,
+  "text": "The same rain that floods the garden also feeds it.",
+  "highlight": "also feeds it",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]
