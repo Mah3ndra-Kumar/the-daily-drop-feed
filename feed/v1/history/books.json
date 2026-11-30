@@ -94,5 +94,13 @@
   "highlight": "replace only the routine",
   "credit": "Idea from The Power of Habit by Charles Duhigg",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-11-30",
+  "no": 11,
+  "text": "Listen to understand before you try to be understood, because real influence begins with genuine empathy.",
+  "highlight": "Listen to understand",
+  "credit": "Idea from The 7 Habits of Highly Effective People by Stephen R. Covey",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

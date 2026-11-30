@@ -94,5 +94,13 @@
   "highlight": "honey fungus",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-11-30",
+  "no": 11,
+  "text": "Wombat poop is cube-shaped, which stops it from rolling away.",
+  "highlight": "Wombat poop is cube-shaped",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

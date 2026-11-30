@@ -94,5 +94,13 @@
   "highlight": "also feeds it",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-11-30",
+  "no": 11,
+  "text": "Perspective is not pretending everything is fine. It is choosing what gets my attention.",
+  "highlight": "what gets my attention",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

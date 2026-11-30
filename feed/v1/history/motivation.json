@@ -94,5 +94,13 @@
   "highlight": "start it",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-11-30",
+  "no": 11,
+  "text": "Effort is not a feeling you wait for. It is the hand you extend toward the day.",
+  "highlight": "the hand you extend",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

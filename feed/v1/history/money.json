@@ -94,5 +94,13 @@
   "highlight": "outlast the urge",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-11-30",
+  "no": 11,
+  "text": "Let patience hold the purse. Let ownership decide what stays when the wanting passes.",
+  "highlight": "patience hold the purse",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]
