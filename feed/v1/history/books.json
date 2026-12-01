@@ -102,5 +102,13 @@
   "highlight": "Listen to understand",
   "credit": "Idea from The 7 Habits of Highly Effective People by Stephen R. Covey",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-01",
+  "no": 12,
+  "text": "Small changes in context and timing can tip an idea into widespread adoption.",
+  "highlight": "tip an idea",
+  "credit": "Idea from The Tipping Point by Malcolm Gladwell",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

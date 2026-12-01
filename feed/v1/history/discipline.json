@@ -102,5 +102,13 @@
   "highlight": "start badly",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-01",
+  "no": 12,
+  "text": "Fold the shirt, answer the email, and let consistency be a series of small returns.",
+  "highlight": "series of small returns",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

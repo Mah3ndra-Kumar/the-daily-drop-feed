@@ -102,5 +102,13 @@
   "highlight": "the hand you extend",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-01",
+  "no": 12,
+  "text": "Begin in the middle of doubt. Motion will teach you the rest.",
+  "highlight": "Motion will teach you",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

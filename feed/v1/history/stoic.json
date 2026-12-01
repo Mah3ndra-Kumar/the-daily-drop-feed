@@ -102,5 +102,13 @@
   "highlight": "power over your mind",
   "credit": "After Marcus Aurelius",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-01",
+  "no": 12,
+  "text": "You can start living right now, if you stop demanding that today look different.",
+  "highlight": "start living right now",
+  "credit": "After Marcus Aurelius",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

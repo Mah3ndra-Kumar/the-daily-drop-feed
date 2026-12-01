@@ -102,5 +102,13 @@
   "highlight": "patience hold the purse",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-01",
+  "no": 12,
+  "text": "Let your money wait longer than your wants do. Ownership is the patience you kept.",
+  "highlight": "Let your money wait",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

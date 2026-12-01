@@ -102,5 +102,13 @@
   "highlight": "what gets my attention",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-01",
+  "no": 12,
+  "text": "Setbacks are not stop signs. They are simply the road asking for a different gear.",
+  "highlight": "different gear",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

@@ -102,5 +102,13 @@
   "highlight": "Wombat poop is cube-shaped",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-01",
+  "no": 12,
+  "text": "The human heart can continue beating even when separated from the body.",
+  "highlight": "beating even when separated",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]
