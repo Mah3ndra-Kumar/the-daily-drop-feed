@@ -110,5 +110,13 @@
   "highlight": "start living right now",
   "credit": "After Marcus Aurelius",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-02",
+  "no": 13,
+  "text": "Lasting peace comes not from more things, but from fewer wants.",
+  "highlight": "fewer wants",
+  "credit": "After Seneca",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

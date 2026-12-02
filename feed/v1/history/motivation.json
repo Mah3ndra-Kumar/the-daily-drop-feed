@@ -110,5 +110,13 @@
   "highlight": "Motion will teach you",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-02",
+  "no": 13,
+  "text": "The morning is not waiting for your best. Bring what you have and begin.",
+  "highlight": "Bring what you have",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

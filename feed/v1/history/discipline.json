@@ -110,5 +110,13 @@
   "highlight": "series of small returns",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-02",
+  "no": 13,
+  "text": "Lace your shoes before your brain votes. The first mile settles the argument.",
+  "highlight": "Lace your shoes",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

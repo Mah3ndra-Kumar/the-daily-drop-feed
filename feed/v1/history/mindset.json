@@ -110,5 +110,13 @@
   "highlight": "different gear",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-02",
+  "no": 13,
+  "text": "The setback is a chapter, not the title. I can turn the page without tearing it out.",
+  "highlight": "turn the page",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

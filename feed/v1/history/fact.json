@@ -110,5 +110,13 @@
   "highlight": "beating even when separated",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-02",
+  "no": 13,
+  "text": "The Sahara desert was green with lakes and rivers thousands of years ago.",
+  "highlight": "green with lakes",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

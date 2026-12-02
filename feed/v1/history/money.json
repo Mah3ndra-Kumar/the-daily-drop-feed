@@ -110,5 +110,13 @@
   "highlight": "Let your money wait",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-02",
+  "no": 13,
+  "text": "Save until your wants grow bored, then own what still matters.",
+  "highlight": "own what still matters",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]
