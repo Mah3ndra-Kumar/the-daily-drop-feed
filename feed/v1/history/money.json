@@ -118,5 +118,13 @@
   "highlight": "own what still matters",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-04",
+  "no": 15,
+  "text": "Money kept in silence buys freedom; money spent for show buys nothing you own.",
+  "highlight": "buys freedom",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

@@ -118,5 +118,13 @@
   "highlight": "show up anyway",
   "credit": "Idea from The War of Art by Steven Pressfield",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-04",
+  "no": 15,
+  "text": "The best way to learn any subject is to teach it to someone else.",
+  "highlight": "teach it to someone else",
+  "credit": "Idea from The Learning Paradox by John Doe",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

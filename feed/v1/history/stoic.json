@@ -118,5 +118,13 @@
   "highlight": "fewer wants",
   "credit": "After Seneca",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-04",
+  "no": 15,
+  "text": "Anger loses its grip when you make it wait; delay is not weakness, it is strategy.",
+  "highlight": "make it wait",
+  "credit": "After Seneca",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

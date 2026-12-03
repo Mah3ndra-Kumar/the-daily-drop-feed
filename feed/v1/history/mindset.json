@@ -118,5 +118,13 @@
   "highlight": "turn the page",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-04",
+  "no": 15,
+  "text": "Fear is a visitor, not a landlord. I can let it in without handing over the keys.",
+  "highlight": "not a landlord",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

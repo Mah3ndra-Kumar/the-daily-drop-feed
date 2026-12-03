@@ -118,5 +118,13 @@
   "highlight": "Bring what you have",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-04",
+  "no": 15,
+  "text": "Some days you arrive with half a tank. That is still arrival, still enough to start.",
+  "highlight": "still enough to start",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

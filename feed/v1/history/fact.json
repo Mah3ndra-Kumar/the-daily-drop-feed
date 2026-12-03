@@ -118,5 +118,13 @@
   "highlight": "green with lakes",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-04",
+  "no": 15,
+  "text": "Earth's magnetic field has flipped many times, recording the reversals in seafloor rock.",
+  "highlight": "flipped many times",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]
