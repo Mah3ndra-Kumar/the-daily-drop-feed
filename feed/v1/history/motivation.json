@@ -126,5 +126,13 @@
   "highlight": "still enough to start",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-05",
+  "no": 16,
+  "text": "Begin at the edge of your energy. The next step does not require the whole map.",
+  "highlight": "edge of your energy",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

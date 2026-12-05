@@ -126,5 +126,13 @@
   "highlight": "flipped many times",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-05",
+  "no": 16,
+  "text": "Your left lung is smaller than your right to make room for your heart.",
+  "highlight": "smaller than your right",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

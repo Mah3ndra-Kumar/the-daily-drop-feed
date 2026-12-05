@@ -126,5 +126,13 @@
   "highlight": "buys freedom",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-05",
+  "no": 16,
+  "text": "Spend on what you will still own when the wanting passes, and let patience pay the rest.",
+  "highlight": "still own when the wanting passes",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

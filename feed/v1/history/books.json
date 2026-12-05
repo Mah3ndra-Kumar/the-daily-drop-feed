@@ -126,5 +126,13 @@
   "highlight": "teach it to someone else",
   "credit": "Idea from The Learning Paradox by John Doe",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-05",
+  "no": 16,
+  "text": "Financial success depends less on what you know and more on how you behave with what you have.",
+  "highlight": "how you behave",
+  "credit": "Idea from The Psychology of Money by Morgan Housel",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

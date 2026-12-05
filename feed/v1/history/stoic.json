@@ -126,5 +126,13 @@
   "highlight": "make it wait",
   "credit": "After Seneca",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-05",
+  "no": 16,
+  "text": "Do not announce your principles; let an ordinary Tuesday embody them.",
+  "highlight": "ordinary Tuesday embody them",
+  "credit": "After Epictetus",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]
