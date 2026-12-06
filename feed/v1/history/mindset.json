@@ -134,5 +134,13 @@
   "highlight": "tired, not certain",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-06",
+  "no": 17,
+  "text": "Fear gets quieter when I stop arguing with it and start walking.",
+  "highlight": "stop arguing with it",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

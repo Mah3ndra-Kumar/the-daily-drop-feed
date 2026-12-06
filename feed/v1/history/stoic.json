@@ -134,5 +134,13 @@
   "highlight": "ordinary Tuesday embody them",
   "credit": "After Epictetus",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-06",
+  "no": 17,
+  "text": "Nothing outside you can touch your will; what disturbs you is your own judgment. Inspect it.",
+  "highlight": "your own judgment",
+  "credit": "After Epictetus",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

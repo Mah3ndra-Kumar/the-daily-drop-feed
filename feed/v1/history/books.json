@@ -134,5 +134,13 @@
   "highlight": "how you behave",
   "credit": "Idea from The Psychology of Money by Morgan Housel",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-06",
+  "no": 17,
+  "text": "Begin each day with the end in mind, so your choices serve the person you intend to become.",
+  "highlight": "end in mind",
+  "credit": "Idea from The 7 Habits of Highly Effective People by Stephen R. Covey",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

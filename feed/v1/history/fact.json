@@ -134,5 +134,13 @@
   "highlight": "smaller than your right",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-06",
+  "no": 17,
+  "text": "Sealed honey can last indefinitely because its low moisture and acidity prevent bacterial growth.",
+  "highlight": "low moisture and acidity",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

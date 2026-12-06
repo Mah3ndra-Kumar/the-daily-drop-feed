@@ -134,5 +134,13 @@
   "highlight": "still own when the wanting passes",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-06",
+  "no": 17,
+  "text": "Money kept in patience becomes ownership; money spent for approval becomes a story you tell.",
+  "highlight": "kept in patience becomes ownership",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]
