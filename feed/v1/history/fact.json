@@ -142,5 +142,13 @@
   "highlight": "low moisture and acidity",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-07",
+  "no": 18,
+  "text": "Trees communicate through underground fungal networks, sharing nutrients and warning signals.",
+  "highlight": "sharing nutrients and warning signals",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

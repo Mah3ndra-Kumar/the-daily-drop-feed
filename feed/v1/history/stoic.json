@@ -142,5 +142,13 @@
   "highlight": "your own judgment",
   "credit": "After Epictetus",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-07",
+  "no": 18,
+  "text": "Focus your effort on what is yours to shape; release the rest without argument.",
+  "highlight": "yours to shape",
+  "credit": "After Epictetus",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

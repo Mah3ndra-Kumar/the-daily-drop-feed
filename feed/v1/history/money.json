@@ -142,5 +142,13 @@
   "highlight": "kept in patience becomes ownership",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-07",
+  "no": 18,
+  "text": "Your savings are patience wearing a quiet coat; ownership is the warmth that stays.",
+  "highlight": "ownership is the warmth",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

@@ -142,5 +142,13 @@
   "highlight": "stop arguing with it",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-07",
+  "no": 18,
+  "text": "The mind is a room. I decide which thoughts get to stay.",
+  "highlight": "I decide which thoughts",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

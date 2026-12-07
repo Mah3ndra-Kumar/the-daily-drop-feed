@@ -142,5 +142,13 @@
   "highlight": "end in mind",
   "credit": "Idea from The 7 Habits of Highly Effective People by Stephen R. Covey",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-07",
+  "no": 18,
+  "text": "Enduring passion and sustained effort matter more than raw talent over time.",
+  "highlight": "passion and sustained effort",
+  "credit": "Idea from Grit by Angela Duckworth",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

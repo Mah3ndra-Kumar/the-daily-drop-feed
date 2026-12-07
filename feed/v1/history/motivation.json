@@ -142,5 +142,13 @@
   "highlight": "Start with the little",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-07",
+  "no": 18,
+  "text": "Begin with what you have. The work will meet you halfway.",
+  "highlight": "work will meet you",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]
