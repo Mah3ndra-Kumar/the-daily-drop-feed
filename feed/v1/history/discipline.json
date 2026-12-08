@@ -150,5 +150,13 @@
   "highlight": "The page is patient",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-08",
+  "no": 19,
+  "text": "You will not always want to. You do it anyway, and wanting catches up later.",
+  "highlight": "do it anyway",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

@@ -150,5 +150,13 @@
   "highlight": "ownership is the warmth",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-08",
+  "no": 19,
+  "text": "Let your money rest until it becomes something you own, not something you show.",
+  "highlight": "something you own",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

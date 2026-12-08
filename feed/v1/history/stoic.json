@@ -150,5 +150,13 @@
   "highlight": "yours to shape",
   "credit": "After Epictetus",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-08",
+  "no": 19,
+  "text": "You are already dying each day; use the hours to practice living well.",
+  "highlight": "practice living well",
+  "credit": "After Seneca",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

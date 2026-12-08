@@ -150,5 +150,13 @@
   "highlight": "I decide which thoughts",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-08",
+  "no": 19,
+  "text": "Self-talk can be honest without being cruel; I am learning the difference.",
+  "highlight": "without being cruel",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

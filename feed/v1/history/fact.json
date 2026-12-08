@@ -150,5 +150,13 @@
   "highlight": "sharing nutrients and warning signals",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-08",
+  "no": 19,
+  "text": "Lightning strikes the ground about a hundred times every second worldwide.",
+  "highlight": "a hundred times every second",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

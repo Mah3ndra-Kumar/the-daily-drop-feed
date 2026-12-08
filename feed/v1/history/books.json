@@ -150,5 +150,13 @@
   "highlight": "passion and sustained effort",
   "credit": "Idea from Grit by Angela Duckworth",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-08",
+  "no": 19,
+  "text": "Most stress comes from imagined futures; return attention to this moment.",
+  "highlight": "this moment",
+  "credit": "Idea from The Power of Now by Eckhart Tolle",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]
