@@ -158,5 +158,13 @@
   "highlight": "without being cruel",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-09",
+  "no": 20,
+  "text": "The setback is not a wall. It is a door I have not opened yet.",
+  "highlight": "a door I have not opened",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

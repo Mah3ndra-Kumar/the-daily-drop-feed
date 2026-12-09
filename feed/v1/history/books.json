@@ -158,5 +158,13 @@
   "highlight": "this moment",
   "credit": "Idea from The Power of Now by Eckhart Tolle",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-09",
+  "no": 20,
+  "text": "Abundant choice often increases anxiety; narrowing options can make decisions clearer and more satisfying.",
+  "highlight": "narrowing options",
+  "credit": "Idea from The Paradox of Choice by Barry Schwartz",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

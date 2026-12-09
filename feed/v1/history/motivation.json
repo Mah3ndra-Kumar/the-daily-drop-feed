@@ -158,5 +158,13 @@
   "highlight": "Start with the hour",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-09",
+  "no": 20,
+  "text": "You will not always feel like starting. Show up with your ordinary effort and begin.",
+  "highlight": "ordinary effort",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

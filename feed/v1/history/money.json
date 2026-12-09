@@ -158,5 +158,13 @@
   "highlight": "something you own",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-09",
+  "no": 20,
+  "text": "Own what outlasts the wanting. Patience is the price of keeping it.",
+  "highlight": "Patience is the price",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

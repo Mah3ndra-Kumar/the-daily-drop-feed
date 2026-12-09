@@ -158,5 +158,13 @@
   "highlight": "a hundred times every second",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-09",
+  "no": 20,
+  "text": "The hummingbird is the only bird that can fly backwards.",
+  "highlight": "fly backwards",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]
