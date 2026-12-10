@@ -166,5 +166,13 @@
   "highlight": "narrowing options",
   "credit": "Idea from The Paradox of Choice by Barry Schwartz",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-10",
+  "no": 21,
+  "text": "Human activity now drives a mass extinction, and deep time reveals how rare this moment is.",
+  "highlight": "mass extinction",
+  "credit": "Idea from The Sixth Extinction: An Unnatural History by Elizabeth Kolbert",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

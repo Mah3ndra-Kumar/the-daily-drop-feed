@@ -166,5 +166,13 @@
   "highlight": "ordinary effort",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-10",
+  "no": 21,
+  "text": "Start with what you have, not what you are missing. Effort is the bridge.",
+  "highlight": "Effort is the bridge",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

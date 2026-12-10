@@ -166,5 +166,13 @@
   "highlight": "Stop acting like you have unlimited tomorrows",
   "credit": "After Seneca",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-10",
+  "no": 21,
+  "text": "Freedom begins when you stop outsourcing your peace to circumstances you never controlled.",
+  "highlight": "stop outsourcing your peace",
+  "credit": "After Epictetus",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

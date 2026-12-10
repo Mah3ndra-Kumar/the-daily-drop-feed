@@ -166,5 +166,13 @@
   "highlight": "ten minutes",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-10",
+  "no": 21,
+  "text": "Put your phone in the other room. Focus grows in the quiet you defend.",
+  "highlight": "the quiet you defend",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

@@ -166,5 +166,13 @@
   "highlight": "fly backwards",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-10",
+  "no": 21,
+  "text": "Sailors once mistook manatees for mermaids, finding them disappointingly plain.",
+  "highlight": "mistook manatees for mermaids",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

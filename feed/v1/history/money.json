@@ -166,5 +166,13 @@
   "highlight": "Patience is the price",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-10",
+  "no": 21,
+  "text": "The best purchase is the one you delay, then still choose to keep.",
+  "highlight": "delay, then still choose",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

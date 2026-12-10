@@ -166,5 +166,13 @@
   "highlight": "a door I have not opened",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-10",
+  "no": 21,
+  "text": "The story I tell myself about today is not the day itself.",
+  "highlight": "not the day itself",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]
