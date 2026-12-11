@@ -174,5 +174,13 @@
   "highlight": "mistook manatees for mermaids",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-11",
+  "no": 22,
+  "text": "A wood frog can survive freezing, its heart stopping until spring thaws it.",
+  "highlight": "survive freezing",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

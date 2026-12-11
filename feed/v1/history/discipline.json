@@ -174,5 +174,13 @@
   "highlight": "the quiet you defend",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-11",
+  "no": 22,
+  "text": "Make the choice before the feeling arrives. Discipline is just kindness with a spine.",
+  "highlight": "kindness with a spine",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

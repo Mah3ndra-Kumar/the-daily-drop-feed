@@ -174,5 +174,13 @@
   "highlight": "delay, then still choose",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-11",
+  "no": 22,
+  "text": "A patient balance is not idle; it is choosing what deserves to stay.",
+  "highlight": "patient balance",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

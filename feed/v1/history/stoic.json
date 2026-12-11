@@ -174,5 +174,13 @@
   "highlight": "stop outsourcing your peace",
   "credit": "After Epictetus",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-11",
+  "no": 22,
+  "text": "No one can reclaim lost years, but you can refuse to waste the next hour.",
+  "highlight": "the next hour",
+  "credit": "After Seneca",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

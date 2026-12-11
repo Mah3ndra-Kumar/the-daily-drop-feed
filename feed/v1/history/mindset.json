@@ -174,5 +174,13 @@
   "highlight": "not the day itself",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-11",
+  "no": 22,
+  "text": "The voice that says you cannot is loud because it is afraid, not because it is right.",
+  "highlight": "afraid, not because it is right",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

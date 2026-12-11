@@ -174,5 +174,13 @@
   "highlight": "Effort is the bridge",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-11",
+  "no": 22,
+  "text": "The work does not need your best. It needs your hands on it today.",
+  "highlight": "hands on it today",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

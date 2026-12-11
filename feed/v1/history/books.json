@@ -174,5 +174,13 @@
   "highlight": "mass extinction",
   "credit": "Idea from The Sixth Extinction: An Unnatural History by Elizabeth Kolbert",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-11",
+  "no": 22,
+  "text": "In complex work, a simple checklist can prevent forgetful errors and free experts to focus on judgment.",
+  "highlight": "prevent forgetful errors",
+  "credit": "Idea from The Checklist Manifesto by Atul Gawande",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]
