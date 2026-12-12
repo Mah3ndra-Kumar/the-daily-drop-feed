@@ -182,5 +182,13 @@
   "highlight": "the next hour",
   "credit": "After Seneca",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-12",
+  "no": 23,
+  "text": "Your character is the only property a bad day cannot take.",
+  "highlight": "only property",
+  "credit": "After Seneca",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

@@ -182,5 +182,13 @@
   "highlight": "prevent forgetful errors",
   "credit": "Idea from The Checklist Manifesto by Atul Gawande",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-12",
+  "no": 23,
+  "text": "The most successful givers help others generously while protecting their own scarce time and energy.",
+  "highlight": "their own scarce time",
+  "credit": "Idea from Give and Take by Adam Grant",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

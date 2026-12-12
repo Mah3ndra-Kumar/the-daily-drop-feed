@@ -182,5 +182,13 @@
   "highlight": "afraid, not because it is right",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-12",
+  "no": 23,
+  "text": "Self-talk is not a judge; it is a witness learning to speak gently.",
+  "highlight": "witness learning to speak",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

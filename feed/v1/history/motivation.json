@@ -182,5 +182,13 @@
   "highlight": "hands on it today",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-12",
+  "no": 23,
+  "text": "You can start without a speech. The day responds to motion, not promises.",
+  "highlight": "responds to motion",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

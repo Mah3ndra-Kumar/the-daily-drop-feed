@@ -182,5 +182,13 @@
   "highlight": "survive freezing",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-12",
+  "no": 23,
+  "text": "The immortal jellyfish can revert to its juvenile form when stressed.",
+  "highlight": "immortal jellyfish",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

@@ -182,5 +182,13 @@
   "highlight": "patient balance",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-12",
+  "no": 23,
+  "text": "Quiet saving is patience in disguise. Ownership is what remains when spending stops performing.",
+  "highlight": "Ownership is what remains",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

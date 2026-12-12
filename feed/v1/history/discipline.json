@@ -182,5 +182,13 @@
   "highlight": "kindness with a spine",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-12",
+  "no": 23,
+  "text": "Tie the trash bag, carry it out. Discipline is often just finishing the ugly little thing.",
+  "highlight": "ugly little thing",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]
