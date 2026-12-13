@@ -190,5 +190,13 @@
   "highlight": "their own scarce time",
   "credit": "Idea from Give and Take by Adam Grant",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-13",
+  "no": 24,
+  "text": "Accurate forecasts come from admitting uncertainty, updating beliefs, and measuring how often you are wrong.",
+  "highlight": "admitting uncertainty",
+  "credit": "Idea from The Signal and the Noise by Nate Silver",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

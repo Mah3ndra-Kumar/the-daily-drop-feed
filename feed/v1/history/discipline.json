@@ -190,5 +190,13 @@
   "highlight": "ugly little thing",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-13",
+  "no": 24,
+  "text": "Feed the dog, then feed the page. A routine is just a promise with a pulse.",
+  "highlight": "promise with a pulse",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

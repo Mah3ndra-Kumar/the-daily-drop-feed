@@ -190,5 +190,13 @@
   "highlight": "responds to motion",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-13",
+  "no": 24,
+  "text": "The first minute is the door. Walk through it before you name the weather.",
+  "highlight": "Walk through it",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

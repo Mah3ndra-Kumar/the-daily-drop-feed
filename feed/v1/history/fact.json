@@ -190,5 +190,13 @@
   "highlight": "immortal jellyfish",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-13",
+  "no": 24,
+  "text": "A single strand of spider silk can stretch more than twice its length before breaking.",
+  "highlight": "stretch more than twice",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

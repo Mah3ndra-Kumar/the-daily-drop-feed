@@ -1,64 +1,64 @@
 {
  "version": 1,
- "date": "2026-12-12",
- "no": 23,
- "generated_at": "2026-12-12T09:53:46+00:00",
+ "date": "2026-12-13",
+ "no": 24,
+ "generated_at": "2026-12-13T07:43:22+00:00",
  "categories": {
   "motivation": {
-   "date": "2026-12-12",
-   "no": 23,
-   "text": "You can start without a speech. The day responds to motion, not promises.",
-   "highlight": "responds to motion",
+   "date": "2026-12-13",
+   "no": 24,
+   "text": "The first minute is the door. Walk through it before you name the weather.",
+   "highlight": "Walk through it",
    "credit": "",
    "model": "deepseek-v4.1-flash:free"
   },
   "discipline": {
-   "date": "2026-12-12",
-   "no": 23,
-   "text": "Tie the trash bag, carry it out. Discipline is often just finishing the ugly little thing.",
-   "highlight": "ugly little thing",
+   "date": "2026-12-13",
+   "no": 24,
+   "text": "Feed the dog, then feed the page. A routine is just a promise with a pulse.",
+   "highlight": "promise with a pulse",
    "credit": "",
    "model": "deepseek-v4.1-flash:free"
   },
   "money": {
-   "date": "2026-12-12",
-   "no": 23,
-   "text": "Quiet saving is patience in disguise. Ownership is what remains when spending stops performing.",
-   "highlight": "Ownership is what remains",
+   "date": "2026-12-13",
+   "no": 24,
+   "text": "Saving is patience made visible; spending is a test of what you truly own.",
+   "highlight": "patience made visible",
    "credit": "",
    "model": "deepseek-v4.1-flash:free"
   },
   "mindset": {
-   "date": "2026-12-12",
-   "no": 23,
-   "text": "Self-talk is not a judge; it is a witness learning to speak gently.",
-   "highlight": "witness learning to speak",
+   "date": "2026-12-13",
+   "no": 24,
+   "text": "The pause before the answer is not empty; it is where I choose my voice.",
+   "highlight": "I choose my voice",
    "credit": "",
    "model": "deepseek-v4.1-flash:free"
   },
   "fact": {
-   "date": "2026-12-12",
-   "no": 23,
-   "text": "The immortal jellyfish can revert to its juvenile form when stressed.",
-   "highlight": "immortal jellyfish",
+   "date": "2026-12-13",
+   "no": 24,
+   "text": "A single strand of spider silk can stretch more than twice its length before breaking.",
+   "highlight": "stretch more than twice",
    "credit": "",
    "model": "deepseek-v4.1-flash:free"
   },
   "books": {
-   "date": "2026-12-12",
-   "no": 23,
-   "text": "The most successful givers help others generously while protecting their own scarce time and energy.",
-   "highlight": "their own scarce time",
-   "credit": "Idea from Give and Take by Adam Grant",
+   "date": "2026-12-13",
+   "no": 24,
+   "text": "Accurate forecasts come from admitting uncertainty, updating beliefs, and measuring how often you are wrong.",
+   "highlight": "admitting uncertainty",
+   "credit": "Idea from The Signal and the Noise by Nate Silver",
    "model": "deepseek-v4.1-flash:free"
   },
   "stoic": {
-   "date": "2026-12-12",
-   "no": 23,
-   "text": "Your character is the only property a bad day cannot take.",
-   "highlight": "only property",
-   "credit": "After Seneca",
-   "model": "deepseek-v4.1-flash:free"
+   "date": "2026-12-13",
+   "no": 24,
+   "text": "Treat every person you meet as a teacher, and the day stops wasting itself. After Marcus Aurelius.",
+   "highlight": "a teacher",
+   "credit": "After Marcus Aurelius",
+   "model": "mimo-v2.6-flash:free"
   }
  },
  "list": [

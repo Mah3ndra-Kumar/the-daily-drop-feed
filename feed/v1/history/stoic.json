@@ -190,5 +190,13 @@
   "highlight": "only property",
   "credit": "After Seneca",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-13",
+  "no": 24,
+  "text": "Treat every person you meet as a teacher, and the day stops wasting itself. After Marcus Aurelius.",
+  "highlight": "a teacher",
+  "credit": "After Marcus Aurelius",
+  "model": "mimo-v2.6-flash:free"
  }
 ]
