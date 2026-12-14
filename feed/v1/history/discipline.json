@@ -198,5 +198,13 @@
   "highlight": "promise with a pulse",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-14",
+  "no": 25,
+  "text": "Close the laptop at nine. Your focus is a room you build with one quiet hour.",
+  "highlight": "focus is a room",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

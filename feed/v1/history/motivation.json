@@ -198,5 +198,13 @@
   "highlight": "Walk through it",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-14",
+  "no": 25,
+  "text": "You do not need the whole staircase. Take the first step and the second will find you.",
+  "highlight": "take the first step",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

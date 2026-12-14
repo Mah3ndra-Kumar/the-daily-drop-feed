@@ -198,5 +198,13 @@
   "highlight": "patience made visible",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-14",
+  "no": 25,
+  "text": "Save with quiet patience, spend with clear purpose, and own only what frees you.",
+  "highlight": "own only what frees you",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

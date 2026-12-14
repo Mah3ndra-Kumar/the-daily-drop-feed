@@ -198,5 +198,13 @@
   "highlight": "admitting uncertainty",
   "credit": "Idea from The Signal and the Noise by Nate Silver",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-14",
+  "no": 25,
+  "text": "Exceptional success often depends on timing, culture, and chance, not solitary genius.",
+  "highlight": "timing, culture, and chance",
+  "credit": "Idea from Outliers by Malcolm Gladwell",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

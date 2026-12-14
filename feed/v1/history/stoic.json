@@ -198,5 +198,13 @@
   "highlight": "a teacher",
   "credit": "After Marcus Aurelius",
   "model": "mimo-v2.6-flash:free"
+ },
+ {
+  "date": "2026-12-14",
+  "no": 25,
+  "text": "Somewhere between what happens and your reaction lies a door only you can open.",
+  "highlight": "only you can open",
+  "credit": "After Epictetus",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

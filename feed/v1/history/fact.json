@@ -198,5 +198,13 @@
   "highlight": "stretch more than twice",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-14",
+  "no": 25,
+  "text": "A day on Mercury lasts about two of its years, making a single sunrise last months.",
+  "highlight": "two of its years",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

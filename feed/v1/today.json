@@ -1,64 +1,64 @@
 {
  "version": 1,
- "date": "2026-12-13",
- "no": 24,
- "generated_at": "2026-12-13T07:43:22+00:00",
+ "date": "2026-12-14",
+ "no": 25,
+ "generated_at": "2026-12-14T08:12:28+00:00",
  "categories": {
   "motivation": {
-   "date": "2026-12-13",
-   "no": 24,
-   "text": "The first minute is the door. Walk through it before you name the weather.",
-   "highlight": "Walk through it",
+   "date": "2026-12-14",
+   "no": 25,
+   "text": "You do not need the whole staircase. Take the first step and the second will find you.",
+   "highlight": "take the first step",
    "credit": "",
    "model": "deepseek-v4.1-flash:free"
   },
   "discipline": {
-   "date": "2026-12-13",
-   "no": 24,
-   "text": "Feed the dog, then feed the page. A routine is just a promise with a pulse.",
-   "highlight": "promise with a pulse",
+   "date": "2026-12-14",
+   "no": 25,
+   "text": "Close the laptop at nine. Your focus is a room you build with one quiet hour.",
+   "highlight": "focus is a room",
    "credit": "",
    "model": "deepseek-v4.1-flash:free"
   },
   "money": {
-   "date": "2026-12-13",
-   "no": 24,
-   "text": "Saving is patience made visible; spending is a test of what you truly own.",
-   "highlight": "patience made visible",
+   "date": "2026-12-14",
+   "no": 25,
+   "text": "Save with quiet patience, spend with clear purpose, and own only what frees you.",
+   "highlight": "own only what frees you",
    "credit": "",
    "model": "deepseek-v4.1-flash:free"
   },
   "mindset": {
-   "date": "2026-12-13",
-   "no": 24,
-   "text": "The pause before the answer is not empty; it is where I choose my voice.",
-   "highlight": "I choose my voice",
+   "date": "2026-12-14",
+   "no": 25,
+   "text": "My perspective is not the weather; it is the window I clean to see through.",
+   "highlight": "window I clean",
    "credit": "",
    "model": "deepseek-v4.1-flash:free"
   },
   "fact": {
-   "date": "2026-12-13",
-   "no": 24,
-   "text": "A single strand of spider silk can stretch more than twice its length before breaking.",
-   "highlight": "stretch more than twice",
+   "date": "2026-12-14",
+   "no": 25,
+   "text": "A day on Mercury lasts about two of its years, making a single sunrise last months.",
+   "highlight": "two of its years",
    "credit": "",
    "model": "deepseek-v4.1-flash:free"
   },
   "books": {
-   "date": "2026-12-13",
-   "no": 24,
-   "text": "Accurate forecasts come from admitting uncertainty, updating beliefs, and measuring how often you are wrong.",
-   "highlight": "admitting uncertainty",
-   "credit": "Idea from The Signal and the Noise by Nate Silver",
+   "date": "2026-12-14",
+   "no": 25,
+   "text": "Exceptional success often depends on timing, culture, and chance, not solitary genius.",
+   "highlight": "timing, culture, and chance",
+   "credit": "Idea from Outliers by Malcolm Gladwell",
    "model": "deepseek-v4.1-flash:free"
   },
   "stoic": {
-   "date": "2026-12-13",
-   "no": 24,
-   "text": "Treat every person you meet as a teacher, and the day stops wasting itself. After Marcus Aurelius.",
-   "highlight": "a teacher",
-   "credit": "After Marcus Aurelius",
-   "model": "mimo-v2.6-flash:free"
+   "date": "2026-12-14",
+   "no": 25,
+   "text": "Somewhere between what happens and your reaction lies a door only you can open.",
+   "highlight": "only you can open",
+   "credit": "After Epictetus",
+   "model": "deepseek-v4.1-flash:free"
   }
  },
  "list": [

@@ -198,5 +198,13 @@
   "highlight": "I choose my voice",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-14",
+  "no": 25,
+  "text": "My perspective is not the weather; it is the window I clean to see through.",
+  "highlight": "window I clean",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]
