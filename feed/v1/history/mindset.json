@@ -206,5 +206,13 @@
   "highlight": "window I clean",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-15",
+  "no": 26,
+  "text": "The knot in my chest is not a prophecy. It is only a feeling, and feelings pass.",
+  "highlight": "not a prophecy",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

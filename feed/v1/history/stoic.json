@@ -206,5 +206,13 @@
   "highlight": "only you can open",
   "credit": "After Epictetus",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-15",
+  "no": 26,
+  "text": "Some of your time is taken, but much is simply lost. Guard the hours you still own.",
+  "highlight": "hours you still own",
+  "credit": "After Seneca",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

@@ -206,5 +206,13 @@
   "highlight": "focus is a room",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-15",
+  "no": 26,
+  "text": "Habits are built in the quiet minutes before anyone claps. Do the small thing now.",
+  "highlight": "Do the small thing now",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

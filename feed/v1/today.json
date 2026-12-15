@@ -1,63 +1,63 @@
 {
  "version": 1,
- "date": "2026-12-14",
- "no": 25,
- "generated_at": "2026-12-14T08:12:28+00:00",
+ "date": "2026-12-15",
+ "no": 26,
+ "generated_at": "2026-12-15T14:22:07+00:00",
  "categories": {
   "motivation": {
-   "date": "2026-12-14",
-   "no": 25,
-   "text": "You do not need the whole staircase. Take the first step and the second will find you.",
-   "highlight": "take the first step",
+   "date": "2026-12-15",
+   "no": 26,
+   "text": "Start where you stand. The work begins the moment your hands touch it.",
+   "highlight": "Start where you stand",
    "credit": "",
-   "model": "deepseek-v4.1-flash:free"
+   "model": "mimo-v2.6-flash:free"
   },
   "discipline": {
-   "date": "2026-12-14",
-   "no": 25,
-   "text": "Close the laptop at nine. Your focus is a room you build with one quiet hour.",
-   "highlight": "focus is a room",
+   "date": "2026-12-15",
+   "no": 26,
+   "text": "Habits are built in the quiet minutes before anyone claps. Do the small thing now.",
+   "highlight": "Do the small thing now",
    "credit": "",
    "model": "deepseek-v4.1-flash:free"
   },
   "money": {
-   "date": "2026-12-14",
-   "no": 25,
-   "text": "Save with quiet patience, spend with clear purpose, and own only what frees you.",
-   "highlight": "own only what frees you",
+   "date": "2026-12-15",
+   "no": 26,
+   "text": "Let patience guard the purse, let ownership choose the keep, and let spending serve a life that remains.",
+   "highlight": "ownership choose the keep",
    "credit": "",
    "model": "deepseek-v4.1-flash:free"
   },
   "mindset": {
-   "date": "2026-12-14",
-   "no": 25,
-   "text": "My perspective is not the weather; it is the window I clean to see through.",
-   "highlight": "window I clean",
+   "date": "2026-12-15",
+   "no": 26,
+   "text": "The knot in my chest is not a prophecy. It is only a feeling, and feelings pass.",
+   "highlight": "not a prophecy",
    "credit": "",
    "model": "deepseek-v4.1-flash:free"
   },
   "fact": {
-   "date": "2026-12-14",
-   "no": 25,
-   "text": "A day on Mercury lasts about two of its years, making a single sunrise last months.",
-   "highlight": "two of its years",
+   "date": "2026-12-15",
+   "no": 26,
+   "text": "A single teaspoon of soil contains more microorganisms than there are people on Earth.",
+   "highlight": "more microorganisms",
    "credit": "",
    "model": "deepseek-v4.1-flash:free"
   },
   "books": {
-   "date": "2026-12-14",
-   "no": 25,
-   "text": "Exceptional success often depends on timing, culture, and chance, not solitary genius.",
-   "highlight": "timing, culture, and chance",
-   "credit": "Idea from Outliers by Malcolm Gladwell",
+   "date": "2026-12-15",
+   "no": 26,
+   "text": "Effectiveness means choosing the right work before doing that work well.",
+   "highlight": "choosing the right work",
+   "credit": "Idea from The Effective Executive by Peter Drucker",
    "model": "deepseek-v4.1-flash:free"
   },
   "stoic": {
-   "date": "2026-12-14",
-   "no": 25,
-   "text": "Somewhere between what happens and your reaction lies a door only you can open.",
-   "highlight": "only you can open",
-   "credit": "After Epictetus",
+   "date": "2026-12-15",
+   "no": 26,
+   "text": "Some of your time is taken, but much is simply lost. Guard the hours you still own.",
+   "highlight": "hours you still own",
+   "credit": "After Seneca",
    "model": "deepseek-v4.1-flash:free"
   }
  },

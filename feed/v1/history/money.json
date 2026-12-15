@@ -206,5 +206,13 @@
   "highlight": "own only what frees you",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-15",
+  "no": 26,
+  "text": "Let patience guard the purse, let ownership choose the keep, and let spending serve a life that remains.",
+  "highlight": "ownership choose the keep",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

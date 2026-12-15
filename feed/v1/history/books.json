@@ -206,5 +206,13 @@
   "highlight": "timing, culture, and chance",
   "credit": "Idea from Outliers by Malcolm Gladwell",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-15",
+  "no": 26,
+  "text": "Effectiveness means choosing the right work before doing that work well.",
+  "highlight": "choosing the right work",
+  "credit": "Idea from The Effective Executive by Peter Drucker",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]
