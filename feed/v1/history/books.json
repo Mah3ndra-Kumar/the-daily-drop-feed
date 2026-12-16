@@ -214,5 +214,13 @@
   "highlight": "choosing the right work",
   "credit": "Idea from The Effective Executive by Peter Drucker",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-16",
+  "no": 27,
+  "text": "Judge a decision by what you knew then, not by how it happened to turn out.",
+  "highlight": "what you knew then",
+  "credit": "Idea from Thinking in Bets by Annie Duke",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

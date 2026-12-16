@@ -214,5 +214,13 @@
   "highlight": "more microorganisms",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-16",
+  "no": 27,
+  "text": "A shrimp's heart is located in its head, just behind the brain.",
+  "highlight": "located in its head",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

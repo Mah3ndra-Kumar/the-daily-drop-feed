@@ -214,5 +214,13 @@
   "highlight": "hours you still own",
   "credit": "After Seneca",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-16",
+  "no": 27,
+  "text": "Any hour can be a retreat, even here, even now, inside your own attention.",
+  "highlight": "inside your own attention",
+  "credit": "After Marcus Aurelius",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

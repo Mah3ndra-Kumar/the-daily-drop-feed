@@ -214,5 +214,13 @@
   "highlight": "ownership choose the keep",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-16",
+  "no": 27,
+  "text": "Save past the itch, spend past the noise, and keep only what still serves you later.",
+  "highlight": "still serves you later",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

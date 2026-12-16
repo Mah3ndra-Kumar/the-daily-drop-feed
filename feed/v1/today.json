@@ -1,63 +1,63 @@
 {
  "version": 1,
- "date": "2026-12-15",
- "no": 26,
- "generated_at": "2026-12-15T14:22:07+00:00",
+ "date": "2026-12-16",
+ "no": 27,
+ "generated_at": "2026-12-16T08:47:26+00:00",
  "categories": {
   "motivation": {
-   "date": "2026-12-15",
-   "no": 26,
-   "text": "Start where you stand. The work begins the moment your hands touch it.",
-   "highlight": "Start where you stand",
+   "date": "2026-12-16",
+   "no": 27,
+   "text": "Nobody is coming to start it for you. Pick up the first thing and move.",
+   "highlight": "Pick up the first thing",
    "credit": "",
-   "model": "mimo-v2.6-flash:free"
+   "model": "deepseek-v4.1-flash:free"
   },
   "discipline": {
-   "date": "2026-12-15",
-   "no": 26,
-   "text": "Habits are built in the quiet minutes before anyone claps. Do the small thing now.",
-   "highlight": "Do the small thing now",
+   "date": "2026-12-16",
+   "no": 27,
+   "text": "Pick up the sock. Tomorrow you will thank the hands that did not wait.",
+   "highlight": "thank the hands",
    "credit": "",
    "model": "deepseek-v4.1-flash:free"
   },
   "money": {
-   "date": "2026-12-15",
-   "no": 26,
-   "text": "Let patience guard the purse, let ownership choose the keep, and let spending serve a life that remains.",
-   "highlight": "ownership choose the keep",
+   "date": "2026-12-16",
+   "no": 27,
+   "text": "Save past the itch, spend past the noise, and keep only what still serves you later.",
+   "highlight": "still serves you later",
    "credit": "",
    "model": "deepseek-v4.1-flash:free"
   },
   "mindset": {
-   "date": "2026-12-15",
-   "no": 26,
-   "text": "The knot in my chest is not a prophecy. It is only a feeling, and feelings pass.",
-   "highlight": "not a prophecy",
+   "date": "2026-12-16",
+   "no": 27,
+   "text": "The voice that says you are not ready is the same one that was not ready yesterday.",
+   "highlight": "not ready yesterday",
    "credit": "",
    "model": "deepseek-v4.1-flash:free"
   },
   "fact": {
-   "date": "2026-12-15",
-   "no": 26,
-   "text": "A single teaspoon of soil contains more microorganisms than there are people on Earth.",
-   "highlight": "more microorganisms",
+   "date": "2026-12-16",
+   "no": 27,
+   "text": "A shrimp's heart is located in its head, just behind the brain.",
+   "highlight": "located in its head",
    "credit": "",
    "model": "deepseek-v4.1-flash:free"
   },
   "books": {
-   "date": "2026-12-15",
-   "no": 26,
-   "text": "Effectiveness means choosing the right work before doing that work well.",
-   "highlight": "choosing the right work",
-   "credit": "Idea from The Effective Executive by Peter Drucker",
+   "date": "2026-12-16",
+   "no": 27,
+   "text": "Judge a decision by what you knew then, not by how it happened to turn out.",
+   "highlight": "what you knew then",
+   "credit": "Idea from Thinking in Bets by Annie Duke",
    "model": "deepseek-v4.1-flash:free"
   },
   "stoic": {
-   "date": "2026-12-15",
-   "no": 26,
-   "text": "Some of your time is taken, but much is simply lost. Guard the hours you still own.",
-   "highlight": "hours you still own",
-   "credit": "After Seneca",
+   "date": "2026-12-16",
+   "no": 27,
+   "text": "Any hour can be a retreat, even here, even now, inside your own attention.",
+   "highlight": "inside your own attention",
+   "credit": "After Marcus Aurelius",
    "model": "deepseek-v4.1-flash:free"
   }
  },
