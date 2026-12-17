@@ -230,5 +230,13 @@
   "highlight": "scared, not the truth",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-18",
+  "no": 29,
+  "text": "A setback can narrow the path without narrowing the person walking it.",
+  "highlight": "without narrowing the person",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

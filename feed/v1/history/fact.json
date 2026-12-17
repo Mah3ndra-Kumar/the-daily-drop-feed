@@ -230,5 +230,13 @@
   "highlight": "tallest mountain on Earth",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-18",
+  "no": 29,
+  "text": "The human body contains enough iron to make a small nail.",
+  "highlight": "enough iron",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

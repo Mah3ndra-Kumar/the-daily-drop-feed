@@ -230,5 +230,13 @@
   "highlight": "Save the first part",
   "credit": "",
   "model": "mimo-v2.6-flash:free"
+ },
+ {
+  "date": "2026-12-18",
+  "no": 29,
+  "text": "Money you never see is the easiest to keep; spend what remains on what remains yours.",
+  "highlight": "easiest to keep",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

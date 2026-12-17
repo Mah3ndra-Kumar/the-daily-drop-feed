@@ -230,5 +230,13 @@
   "highlight": "chase balance",
   "credit": "Idea from Outliers by Malcolm Gladwell",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-18",
+  "no": 29,
+  "text": "What blocks your path can become the path itself if you treat obstacles as fuel.",
+  "highlight": "become the path",
+  "credit": "Idea from The Obstacle Is the Way by Ryan Holiday",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

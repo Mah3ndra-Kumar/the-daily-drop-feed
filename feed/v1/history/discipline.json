@@ -230,5 +230,13 @@
   "highlight": "hand on your back",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-18",
+  "no": 29,
+  "text": "Discipline is boring on purpose. That is how it keeps its promise when you are not watching.",
+  "highlight": "boring on purpose",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

@@ -230,5 +230,13 @@
   "highlight": "your will to choose",
   "credit": "After Epictetus",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-18",
+  "no": 29,
+  "text": "The clearest answer to cruelty is to refuse its shape in your own conduct.",
+  "highlight": "refuse its shape",
+  "credit": "After Marcus Aurelius",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

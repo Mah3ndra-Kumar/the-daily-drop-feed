@@ -230,5 +230,13 @@
   "highlight": "Begin with the hands",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-18",
+  "no": 29,
+  "text": "Do the small thing badly if you must. Showing up still counts as the work.",
+  "highlight": "Showing up still counts",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

@@ -1,63 +1,63 @@
 {
  "version": 1,
- "date": "2026-12-17",
- "no": 28,
- "generated_at": "2026-12-17T00:33:44+00:00",
+ "date": "2026-12-18",
+ "no": 29,
+ "generated_at": "2026-12-17T22:24:47+00:00",
  "categories": {
   "motivation": {
-   "date": "2026-12-17",
-   "no": 28,
-   "text": "The day will not wait for your courage. Begin with the hands you have.",
-   "highlight": "Begin with the hands",
+   "date": "2026-12-18",
+   "no": 29,
+   "text": "Do the small thing badly if you must. Showing up still counts as the work.",
+   "highlight": "Showing up still counts",
    "credit": "",
    "model": "deepseek-v4.1-flash:free"
   },
   "discipline": {
-   "date": "2026-12-17",
-   "no": 28,
-   "text": "Discipline is a hand on your back. It walks you to the desk when you would rather drift.",
-   "highlight": "hand on your back",
+   "date": "2026-12-18",
+   "no": 29,
+   "text": "Discipline is boring on purpose. That is how it keeps its promise when you are not watching.",
+   "highlight": "boring on purpose",
    "credit": "",
    "model": "deepseek-v4.1-flash:free"
   },
   "money": {
-   "date": "2026-12-17",
-   "no": 28,
-   "text": "Save the first part, not the leftover. What you keep first is what you end up owning.",
-   "highlight": "Save the first part",
+   "date": "2026-12-18",
+   "no": 29,
+   "text": "Money you never see is the easiest to keep; spend what remains on what remains yours.",
+   "highlight": "easiest to keep",
    "credit": "",
-   "model": "mimo-v2.6-flash:free"
+   "model": "deepseek-v4.1-flash:free"
   },
   "mindset": {
-   "date": "2026-12-17",
-   "no": 28,
-   "text": "The thought that says you can't is just scared, not the truth.",
-   "highlight": "scared, not the truth",
+   "date": "2026-12-18",
+   "no": 29,
+   "text": "A setback can narrow the path without narrowing the person walking it.",
+   "highlight": "without narrowing the person",
    "credit": "",
    "model": "deepseek-v4.1-flash:free"
   },
   "fact": {
-   "date": "2026-12-17",
-   "no": 28,
-   "text": "Mauna Kea is the tallest mountain on Earth when measured from its base.",
-   "highlight": "tallest mountain on Earth",
+   "date": "2026-12-18",
+   "no": 29,
+   "text": "The human body contains enough iron to make a small nail.",
+   "highlight": "enough iron",
    "credit": "",
    "model": "deepseek-v4.1-flash:free"
   },
   "books": {
-   "date": "2026-12-17",
-   "no": 28,
-   "text": "Great work is rarely done by those who chase balance; it is done by those who choose.",
-   "highlight": "chase balance",
-   "credit": "Idea from Outliers by Malcolm Gladwell",
+   "date": "2026-12-18",
+   "no": 29,
+   "text": "What blocks your path can become the path itself if you treat obstacles as fuel.",
+   "highlight": "become the path",
+   "credit": "Idea from The Obstacle Is the Way by Ryan Holiday",
    "model": "deepseek-v4.1-flash:free"
   },
   "stoic": {
-   "date": "2026-12-17",
-   "no": 28,
-   "text": "You can lose everything else, but not your will to choose your response.",
-   "highlight": "your will to choose",
-   "credit": "After Epictetus",
+   "date": "2026-12-18",
+   "no": 29,
+   "text": "The clearest answer to cruelty is to refuse its shape in your own conduct.",
+   "highlight": "refuse its shape",
+   "credit": "After Marcus Aurelius",
    "model": "deepseek-v4.1-flash:free"
   }
  },
