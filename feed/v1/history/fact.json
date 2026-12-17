@@ -222,5 +222,13 @@
   "highlight": "located in its head",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-17",
+  "no": 28,
+  "text": "Mauna Kea is the tallest mountain on Earth when measured from its base.",
+  "highlight": "tallest mountain on Earth",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

@@ -222,5 +222,13 @@
   "highlight": "inside your own attention",
   "credit": "After Marcus Aurelius",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-17",
+  "no": 28,
+  "text": "You can lose everything else, but not your will to choose your response.",
+  "highlight": "your will to choose",
+  "credit": "After Epictetus",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

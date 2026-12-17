@@ -222,5 +222,13 @@
   "highlight": "Pick up the first thing",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-17",
+  "no": 28,
+  "text": "The day will not wait for your courage. Begin with the hands you have.",
+  "highlight": "Begin with the hands",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

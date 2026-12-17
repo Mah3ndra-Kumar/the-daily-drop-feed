@@ -222,5 +222,13 @@
   "highlight": "what you knew then",
   "credit": "Idea from Thinking in Bets by Annie Duke",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-17",
+  "no": 28,
+  "text": "Great work is rarely done by those who chase balance; it is done by those who choose.",
+  "highlight": "chase balance",
+  "credit": "Idea from Outliers by Malcolm Gladwell",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

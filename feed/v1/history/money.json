@@ -222,5 +222,13 @@
   "highlight": "still serves you later",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-17",
+  "no": 28,
+  "text": "Save the first part, not the leftover. What you keep first is what you end up owning.",
+  "highlight": "Save the first part",
+  "credit": "",
+  "model": "mimo-v2.6-flash:free"
  }
 ]

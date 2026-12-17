@@ -222,5 +222,13 @@
   "highlight": "thank the hands",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-17",
+  "no": 28,
+  "text": "Discipline is a hand on your back. It walks you to the desk when you would rather drift.",
+  "highlight": "hand on your back",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

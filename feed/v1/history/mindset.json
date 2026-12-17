@@ -222,5 +222,13 @@
   "highlight": "not ready yesterday",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-17",
+  "no": 28,
+  "text": "The thought that says you can't is just scared, not the truth.",
+  "highlight": "scared, not the truth",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]
