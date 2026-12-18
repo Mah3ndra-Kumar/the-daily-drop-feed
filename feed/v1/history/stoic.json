@@ -238,5 +238,13 @@
   "highlight": "refuse its shape",
   "credit": "After Marcus Aurelius",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-19",
+  "no": 30,
+  "text": "Before the day asks anything of you, decide what kind of person will answer.",
+  "highlight": "what kind of person",
+  "credit": "After Epictetus",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

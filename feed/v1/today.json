@@ -1,63 +1,63 @@
 {
  "version": 1,
- "date": "2026-12-18",
- "no": 29,
- "generated_at": "2026-12-17T22:24:47+00:00",
+ "date": "2026-12-19",
+ "no": 30,
+ "generated_at": "2026-12-18T22:21:59+00:00",
  "categories": {
   "motivation": {
-   "date": "2026-12-18",
-   "no": 29,
-   "text": "Do the small thing badly if you must. Showing up still counts as the work.",
-   "highlight": "Showing up still counts",
+   "date": "2026-12-19",
+   "no": 30,
+   "text": "Arrive with your doubts still in your pocket. Begin with your hands anyway.",
+   "highlight": "Begin with your hands",
    "credit": "",
    "model": "deepseek-v4.1-flash:free"
   },
   "discipline": {
-   "date": "2026-12-18",
-   "no": 29,
-   "text": "Discipline is boring on purpose. That is how it keeps its promise when you are not watching.",
-   "highlight": "boring on purpose",
+   "date": "2026-12-19",
+   "no": 30,
+   "text": "Wipe the counter. Then begin the task you have been circling all morning.",
+   "highlight": "begin the task",
    "credit": "",
    "model": "deepseek-v4.1-flash:free"
   },
   "money": {
-   "date": "2026-12-18",
-   "no": 29,
-   "text": "Money you never see is the easiest to keep; spend what remains on what remains yours.",
-   "highlight": "easiest to keep",
+   "date": "2026-12-19",
+   "no": 30,
+   "text": "Keep money out of sight and let patience decide what you own.",
+   "highlight": "let patience decide",
    "credit": "",
    "model": "deepseek-v4.1-flash:free"
   },
   "mindset": {
-   "date": "2026-12-18",
-   "no": 29,
-   "text": "A setback can narrow the path without narrowing the person walking it.",
-   "highlight": "without narrowing the person",
+   "date": "2026-12-19",
+   "no": 30,
+   "text": "A hard thought is not a command; it is a signal asking for a slower response.",
+   "highlight": "not a command",
    "credit": "",
    "model": "deepseek-v4.1-flash:free"
   },
   "fact": {
-   "date": "2026-12-18",
-   "no": 29,
-   "text": "The human body contains enough iron to make a small nail.",
-   "highlight": "enough iron",
+   "date": "2026-12-19",
+   "no": 30,
+   "text": "Cleopatra lived closer in time to the moon landing than to the Great Pyramid's construction.",
+   "highlight": "closer in time",
    "credit": "",
-   "model": "deepseek-v4.1-flash:free"
+   "model": "mimo-v2.6-flash:free"
   },
   "books": {
-   "date": "2026-12-18",
-   "no": 29,
-   "text": "What blocks your path can become the path itself if you treat obstacles as fuel.",
-   "highlight": "become the path",
-   "credit": "Idea from The Obstacle Is the Way by Ryan Holiday",
+   "date": "2026-12-19",
+   "no": 30,
+   "text": "Treat knowledge as a portfolio; invest regularly and diversify, because expertise decays when you stop learning.",
+   "highlight": "invest regularly and diversify",
+   "credit": "Idea from The Pragmatic Programmer by Andrew Hunt and David Thomas",
    "model": "deepseek-v4.1-flash:free"
   },
   "stoic": {
-   "date": "2026-12-18",
-   "no": 29,
-   "text": "The clearest answer to cruelty is to refuse its shape in your own conduct.",
-   "highlight": "refuse its shape",
-   "credit": "After Marcus Aurelius",
+   "date": "2026-12-19",
+   "no": 30,
+   "text": "Before the day asks anything of you, decide what kind of person will answer.",
+   "highlight": "what kind of person",
+   "credit": "After Epictetus",
    "model": "deepseek-v4.1-flash:free"
   }
  },

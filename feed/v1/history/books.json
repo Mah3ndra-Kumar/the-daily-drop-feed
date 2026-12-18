@@ -238,5 +238,13 @@
   "highlight": "become the path",
   "credit": "Idea from The Obstacle Is the Way by Ryan Holiday",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-19",
+  "no": 30,
+  "text": "Treat knowledge as a portfolio; invest regularly and diversify, because expertise decays when you stop learning.",
+  "highlight": "invest regularly and diversify",
+  "credit": "Idea from The Pragmatic Programmer by Andrew Hunt and David Thomas",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

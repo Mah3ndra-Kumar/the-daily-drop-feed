@@ -238,5 +238,13 @@
   "highlight": "enough iron",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-19",
+  "no": 30,
+  "text": "Cleopatra lived closer in time to the moon landing than to the Great Pyramid's construction.",
+  "highlight": "closer in time",
+  "credit": "",
+  "model": "mimo-v2.6-flash:free"
  }
 ]

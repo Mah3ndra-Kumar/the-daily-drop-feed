@@ -238,5 +238,13 @@
   "highlight": "Showing up still counts",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-19",
+  "no": 30,
+  "text": "Arrive with your doubts still in your pocket. Begin with your hands anyway.",
+  "highlight": "Begin with your hands",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]
