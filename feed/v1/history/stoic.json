@@ -246,5 +246,13 @@
   "highlight": "what kind of person",
   "credit": "After Epictetus",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-20",
+  "no": 31,
+  "text": "Let today's inconvenience be the rehearsal; your character is built in the unglamorous repetitions.",
+  "highlight": "character is built",
+  "credit": "After Epictetus",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

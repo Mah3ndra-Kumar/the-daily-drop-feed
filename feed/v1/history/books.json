@@ -246,5 +246,13 @@
   "highlight": "invest regularly and diversify",
   "credit": "Idea from The Pragmatic Programmer by Andrew Hunt and David Thomas",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-20",
+  "no": 31,
+  "text": "When an object confuses you, blame the design, not your intelligence; good design makes the right action obvious.",
+  "highlight": "blame the design",
+  "credit": "Idea from The Design of Everyday Things by Don Norman",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

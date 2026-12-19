@@ -246,5 +246,13 @@
   "highlight": "Begin with your hands",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-20",
+  "no": 31,
+  "text": "You do not have to be impressive today. You have to be present and start.",
+  "highlight": "present and start",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

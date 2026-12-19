@@ -246,5 +246,13 @@
   "highlight": "begin the task",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-20",
+  "no": 31,
+  "text": "Open the hardest file first; the rest of the day follows your posture.",
+  "highlight": "follows your posture",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

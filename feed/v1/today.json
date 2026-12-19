@@ -1,62 +1,62 @@
 {
  "version": 1,
- "date": "2026-12-19",
- "no": 30,
- "generated_at": "2026-12-18T22:21:59+00:00",
+ "date": "2026-12-20",
+ "no": 31,
+ "generated_at": "2026-12-19T21:38:19+00:00",
  "categories": {
   "motivation": {
-   "date": "2026-12-19",
-   "no": 30,
-   "text": "Arrive with your doubts still in your pocket. Begin with your hands anyway.",
-   "highlight": "Begin with your hands",
+   "date": "2026-12-20",
+   "no": 31,
+   "text": "You do not have to be impressive today. You have to be present and start.",
+   "highlight": "present and start",
    "credit": "",
    "model": "deepseek-v4.1-flash:free"
   },
   "discipline": {
-   "date": "2026-12-19",
-   "no": 30,
-   "text": "Wipe the counter. Then begin the task you have been circling all morning.",
-   "highlight": "begin the task",
+   "date": "2026-12-20",
+   "no": 31,
+   "text": "Open the hardest file first; the rest of the day follows your posture.",
+   "highlight": "follows your posture",
    "credit": "",
    "model": "deepseek-v4.1-flash:free"
   },
   "money": {
-   "date": "2026-12-19",
-   "no": 30,
-   "text": "Keep money out of sight and let patience decide what you own.",
-   "highlight": "let patience decide",
+   "date": "2026-12-20",
+   "no": 31,
+   "text": "Let saved money age. Spend it only when ownership feels more useful than the urge.",
+   "highlight": "ownership feels more useful",
    "credit": "",
    "model": "deepseek-v4.1-flash:free"
   },
   "mindset": {
-   "date": "2026-12-19",
-   "no": 30,
-   "text": "A hard thought is not a command; it is a signal asking for a slower response.",
-   "highlight": "not a command",
+   "date": "2026-12-20",
+   "no": 31,
+   "text": "My mind can be noisy and still not be right about me.",
+   "highlight": "not be right",
    "credit": "",
    "model": "deepseek-v4.1-flash:free"
   },
   "fact": {
-   "date": "2026-12-19",
-   "no": 30,
-   "text": "Cleopatra lived closer in time to the moon landing than to the Great Pyramid's construction.",
-   "highlight": "closer in time",
+   "date": "2026-12-20",
+   "no": 31,
+   "text": "Dolphins sleep with one half of their brain at a time, keeping the other awake.",
+   "highlight": "half of their brain",
    "credit": "",
-   "model": "mimo-v2.6-flash:free"
+   "model": "deepseek-v4.1-flash:free"
   },
   "books": {
-   "date": "2026-12-19",
-   "no": 30,
-   "text": "Treat knowledge as a portfolio; invest regularly and diversify, because expertise decays when you stop learning.",
-   "highlight": "invest regularly and diversify",
-   "credit": "Idea from The Pragmatic Programmer by Andrew Hunt and David Thomas",
+   "date": "2026-12-20",
+   "no": 31,
+   "text": "When an object confuses you, blame the design, not your intelligence; good design makes the right action obvious.",
+   "highlight": "blame the design",
+   "credit": "Idea from The Design of Everyday Things by Don Norman",
    "model": "deepseek-v4.1-flash:free"
   },
   "stoic": {
-   "date": "2026-12-19",
-   "no": 30,
-   "text": "Before the day asks anything of you, decide what kind of person will answer.",
-   "highlight": "what kind of person",
+   "date": "2026-12-20",
+   "no": 31,
+   "text": "Let today's inconvenience be the rehearsal; your character is built in the unglamorous repetitions.",
+   "highlight": "character is built",
    "credit": "After Epictetus",
    "model": "deepseek-v4.1-flash:free"
   }

@@ -246,5 +246,13 @@
   "highlight": "let patience decide",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-20",
+  "no": 31,
+  "text": "Let saved money age. Spend it only when ownership feels more useful than the urge.",
+  "highlight": "ownership feels more useful",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

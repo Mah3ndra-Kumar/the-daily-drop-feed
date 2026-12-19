@@ -246,5 +246,13 @@
   "highlight": "closer in time",
   "credit": "",
   "model": "mimo-v2.6-flash:free"
+ },
+ {
+  "date": "2026-12-20",
+  "no": 31,
+  "text": "Dolphins sleep with one half of their brain at a time, keeping the other awake.",
+  "highlight": "half of their brain",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]
