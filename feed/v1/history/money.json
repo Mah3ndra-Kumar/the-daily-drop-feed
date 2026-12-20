@@ -254,5 +254,13 @@
   "highlight": "ownership feels more useful",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-21",
+  "no": 32,
+  "text": "Money earns its keep when patience decides the purchase and ownership ends the argument.",
+  "highlight": "patience decides the purchase",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

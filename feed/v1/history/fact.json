@@ -254,5 +254,13 @@
   "highlight": "half of their brain",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-21",
+  "no": 32,
+  "text": "Every second, your bone marrow makes about a million new red blood cells.",
+  "highlight": "million new red blood cells",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

@@ -254,5 +254,13 @@
   "highlight": "blame the design",
   "credit": "Idea from The Design of Everyday Things by Don Norman",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-21",
+  "no": 32,
+  "text": "Face the hardest facts while keeping faith that you will prevail.",
+  "highlight": "hardest facts",
+  "credit": "Idea from Good to Great by Jim Collins",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

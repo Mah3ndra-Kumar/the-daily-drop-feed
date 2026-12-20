@@ -254,5 +254,13 @@
   "highlight": "not be right",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-21",
+  "no": 32,
+  "text": "Fear is a signal to slow down, not a reason to disappear.",
+  "highlight": "signal to slow down",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

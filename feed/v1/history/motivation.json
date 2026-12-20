@@ -254,5 +254,13 @@
   "highlight": "present and start",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-21",
+  "no": 32,
+  "text": "A slow beginning is still a beginning. Keep your hands on the next small thing.",
+  "highlight": "still a beginning",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

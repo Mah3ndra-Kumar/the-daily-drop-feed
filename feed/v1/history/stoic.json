@@ -254,5 +254,13 @@
   "highlight": "character is built",
   "credit": "After Epictetus",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-21",
+  "no": 32,
+  "text": "Choose one small discomfort today so comfort does not choose you.",
+  "highlight": "one small discomfort",
+  "credit": "After Seneca",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]
