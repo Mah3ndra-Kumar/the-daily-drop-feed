@@ -270,5 +270,13 @@
   "highlight": "live for centuries",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-23",
+  "no": 34,
+  "text": "Some octopuses taste with their arms, sensing chemicals by touch.",
+  "highlight": "taste with their arms",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

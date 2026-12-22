@@ -270,5 +270,13 @@
   "highlight": "your judgments your own",
   "credit": "After Epictetus",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-23",
+  "no": 34,
+  "text": "Let the first clumsy attempt count as progress, not evidence against you.",
+  "highlight": "first clumsy attempt",
+  "credit": "After Epictetus",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

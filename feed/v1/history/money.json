@@ -270,5 +270,13 @@
   "highlight": "possessions you actually control",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-23",
+  "no": 34,
+  "text": "Save before you spend, wait before you buy, and let ownership be the proof that patience worked.",
+  "highlight": "ownership be the proof",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

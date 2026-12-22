@@ -270,5 +270,13 @@
   "highlight": "effort made visible",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-23",
+  "no": 34,
+  "text": "The day does not require your certainty. Put your hands on one task and stay.",
+  "highlight": "hands on one task",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

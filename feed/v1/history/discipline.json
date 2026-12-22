@@ -270,5 +270,13 @@
   "highlight": "boring thing first",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-23",
+  "no": 34,
+  "text": "Close the extra tab. Your attention is a muscle, not a lottery ticket.",
+  "highlight": "attention is a muscle",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]
