@@ -262,5 +262,13 @@
   "highlight": "evening will believe it",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-22",
+  "no": 33,
+  "text": "Finish the boring thing first. It clears the desk and steadies your hands.",
+  "highlight": "boring thing first",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

@@ -262,5 +262,13 @@
   "highlight": "one small discomfort",
   "credit": "After Seneca",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-22",
+  "no": 33,
+  "text": "You can leave the crowd without leaving the room; keep your judgments your own.",
+  "highlight": "your judgments your own",
+  "credit": "After Epictetus",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

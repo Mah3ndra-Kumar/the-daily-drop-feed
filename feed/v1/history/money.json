@@ -262,5 +262,13 @@
   "highlight": "patience decides the purchase",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-22",
+  "no": 33,
+  "text": "Undisturbed savings become options; delayed purchases become possessions you actually control.",
+  "highlight": "possessions you actually control",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

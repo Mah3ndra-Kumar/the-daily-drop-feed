@@ -262,5 +262,13 @@
   "highlight": "million new red blood cells",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-22",
+  "no": 33,
+  "text": "A Greenland shark can live for centuries, swimming slowly beneath Arctic ice.",
+  "highlight": "live for centuries",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

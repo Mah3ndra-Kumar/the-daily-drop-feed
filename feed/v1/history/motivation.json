@@ -262,5 +262,13 @@
   "highlight": "still a beginning",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-22",
+  "no": 33,
+  "text": "Begin with the work in reach. Showing up is effort made visible.",
+  "highlight": "effort made visible",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

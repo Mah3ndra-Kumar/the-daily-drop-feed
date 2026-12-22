@@ -262,5 +262,13 @@
   "highlight": "signal to slow down",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-22",
+  "no": 33,
+  "text": "A bad morning can set the tone, but I decide whether it sets the day.",
+  "highlight": "I decide whether",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

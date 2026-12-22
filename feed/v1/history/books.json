@@ -262,5 +262,13 @@
   "highlight": "hardest facts",
   "credit": "Idea from Good to Great by Jim Collins",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-22",
+  "no": 33,
+  "text": "Let other people judge you; their opinions are separate tasks, not yours to carry.",
+  "highlight": "separate tasks",
+  "credit": "Idea from The Courage to Be Disliked by Ichiro Kishimi and Fumitake Koga",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]
