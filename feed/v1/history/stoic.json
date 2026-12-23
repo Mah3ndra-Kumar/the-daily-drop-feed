@@ -278,5 +278,13 @@
   "highlight": "first clumsy attempt",
   "credit": "After Epictetus",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-24",
+  "no": 35,
+  "text": "Freedom is not doing whatever you want; it is wanting less than impulse demands.",
+  "highlight": "wanting less than impulse",
+  "credit": "After Epictetus",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

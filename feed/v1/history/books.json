@@ -278,5 +278,13 @@
   "highlight": "original thought is cultivated",
   "credit": "Idea from Quiet by Susan Cain",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-24",
+  "no": 35,
+  "text": "Want to see clearly more than you want to feel right. That preference changes how you search for evidence.",
+  "highlight": "see clearly",
+  "credit": "Idea from The Scout Mindset by Julia Galef",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

@@ -278,5 +278,13 @@
   "highlight": "practice a steadier mind",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-24",
+  "no": 35,
+  "text": "I can be uncertain and still choose the next honest thing to do.",
+  "highlight": "next honest thing",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

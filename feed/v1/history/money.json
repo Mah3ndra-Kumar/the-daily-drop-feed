@@ -278,5 +278,13 @@
   "highlight": "ownership be the proof",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-24",
+  "no": 35,
+  "text": "Savings are stored choices; patience is the clerk, and ownership is what survives the receipt.",
+  "highlight": "what survives the receipt",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

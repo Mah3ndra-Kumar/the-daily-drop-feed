@@ -278,5 +278,13 @@
   "highlight": "taste with their arms",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-24",
+  "no": 35,
+  "text": "Koala fingerprints are nearly indistinguishable from human ones, even under a microscope.",
+  "highlight": "nearly indistinguishable",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]
