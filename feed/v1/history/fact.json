@@ -286,5 +286,13 @@
   "highlight": "nearly indistinguishable",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-25",
+  "no": 36,
+  "text": "A cockroach can survive for weeks without its head because it breathes through spiracles.",
+  "highlight": "survive for weeks",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

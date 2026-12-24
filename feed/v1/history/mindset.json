@@ -286,5 +286,13 @@
   "highlight": "next honest thing",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-25",
+  "no": 36,
+  "text": "A setback is a fact I can work with, not a sentence I have to serve.",
+  "highlight": "not a sentence",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

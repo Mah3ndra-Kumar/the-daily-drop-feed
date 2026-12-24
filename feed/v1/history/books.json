@@ -286,5 +286,13 @@
   "highlight": "see clearly",
   "credit": "Idea from The Scout Mindset by Julia Galef",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-25",
+  "no": 36,
+  "text": "Saying no is not rejection; it is how you protect your yes.",
+  "highlight": "protect your yes",
+  "credit": "Idea from Essentialism by Greg McKeown",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

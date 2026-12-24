@@ -286,5 +286,13 @@
   "highlight": "wanting less than impulse",
   "credit": "After Epictetus",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-25",
+  "no": 36,
+  "text": "Don't wait for the day to feel right. Make the right effort in the day you have. After Seneca.",
+  "highlight": "Make the right effort",
+  "credit": "After Seneca",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

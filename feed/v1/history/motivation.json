@@ -286,5 +286,13 @@
   "highlight": "hands are unsure",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-25",
+  "no": 36,
+  "text": "Pick up the nearest useful thing and let your hands make the case for starting.",
+  "highlight": "hands make the case",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]
