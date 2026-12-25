@@ -294,5 +294,13 @@
   "highlight": "protect your yes",
   "credit": "Idea from Essentialism by Greg McKeown",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-26",
+  "no": 37,
+  "text": "Build rare skills first; passion tends to follow mastery, not precede it.",
+  "highlight": "follow mastery",
+  "credit": "Idea from So Good They Can't Ignore You by Cal Newport",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

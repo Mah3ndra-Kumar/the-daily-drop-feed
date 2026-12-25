@@ -294,5 +294,13 @@
   "highlight": "not a sentence",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-26",
+  "no": 37,
+  "text": "The view changes when I stop demanding the day be easier.",
+  "highlight": "stop demanding the day",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

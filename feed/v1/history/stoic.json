@@ -294,5 +294,13 @@
   "highlight": "Make the right effort",
   "credit": "After Seneca",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-26",
+  "no": 37,
+  "text": "Choose companions who improve your habits; solitude is better than careless company.",
+  "highlight": "improve your habits",
+  "credit": "After Seneca",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

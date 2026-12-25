@@ -294,5 +294,13 @@
   "highlight": "Patience signs the deed",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-26",
+  "no": 37,
+  "text": "A purchase made to impress is a rental. A purchase made to serve is an anchor.",
+  "highlight": "serve is an anchor",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]
