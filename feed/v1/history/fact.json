@@ -302,5 +302,13 @@
   "highlight": "loose skin folds",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-27",
+  "no": 38,
+  "text": "Babies are born with more bones than adults, many of which later fuse together.",
+  "highlight": "more bones than adults",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

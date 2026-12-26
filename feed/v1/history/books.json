@@ -302,5 +302,13 @@
   "highlight": "follow mastery",
   "credit": "Idea from So Good They Can't Ignore You by Cal Newport",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-27",
+  "no": 38,
+  "text": "Trauma lives in the body, so healing often requires safe connection and gentle attention to physical sensation.",
+  "highlight": "healing often requires",
+  "credit": "Idea from The Body Keeps the Score by Bessel van der Kolk",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

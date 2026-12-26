@@ -302,5 +302,13 @@
   "highlight": "stop demanding the day",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-27",
+  "no": 38,
+  "text": "Uncertainty is not the same as danger; I can take the next step without a full map.",
+  "highlight": "without a full map",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

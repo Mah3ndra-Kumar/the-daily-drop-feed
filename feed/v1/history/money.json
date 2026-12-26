@@ -302,5 +302,13 @@
   "highlight": "serve is an anchor",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-27",
+  "no": 38,
+  "text": "Keep the money that keeps your options open, and buy only what you will still value.",
+  "highlight": "keeps your options open",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

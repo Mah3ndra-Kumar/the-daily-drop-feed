@@ -302,5 +302,13 @@
   "highlight": "improve your habits",
   "credit": "After Seneca",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-27",
+  "no": 38,
+  "text": "Someone insulted you. Decide what it means before deciding what to do. After Marcus Aurelius.",
+  "highlight": "Decide what it means",
+  "credit": "After Marcus Aurelius",
+  "model": "mimo-v2.6-flash:free"
  }
 ]

@@ -302,5 +302,13 @@
   "highlight": "Fill it with effort",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-27",
+  "no": 38,
+  "text": "You don't need a perfect morning. Bring your ordinary effort and start where you are.",
+  "highlight": "ordinary effort",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

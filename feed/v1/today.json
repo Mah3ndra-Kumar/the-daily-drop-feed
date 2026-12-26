@@ -1,64 +1,64 @@
 {
  "version": 1,
- "date": "2026-12-26",
- "no": 37,
- "generated_at": "2026-12-25T23:10:04+00:00",
+ "date": "2026-12-27",
+ "no": 38,
+ "generated_at": "2026-12-26T22:20:14+00:00",
  "categories": {
   "motivation": {
-   "date": "2026-12-26",
-   "no": 37,
-   "text": "The hour is small and unremarkable. Fill it with effort anyway; that is how a life gets built.",
-   "highlight": "Fill it with effort",
+   "date": "2026-12-27",
+   "no": 38,
+   "text": "You don't need a perfect morning. Bring your ordinary effort and start where you are.",
+   "highlight": "ordinary effort",
    "credit": "",
    "model": "deepseek-v4.1-flash:free"
   },
   "discipline": {
-   "date": "2026-12-26",
-   "no": 37,
-   "text": "Water the plant before you open the laptop. Small upkeep keeps a life standing.",
-   "highlight": "keeps a life standing",
+   "date": "2026-12-27",
+   "no": 38,
+   "text": "Pay the bill before lunch. Small grown-up chores make the afternoon feel like yours.",
+   "highlight": "before lunch",
    "credit": "",
    "model": "deepseek-v4.1-flash:free"
   },
   "money": {
-   "date": "2026-12-26",
-   "no": 37,
-   "text": "A purchase made to impress is a rental. A purchase made to serve is an anchor.",
-   "highlight": "serve is an anchor",
+   "date": "2026-12-27",
+   "no": 38,
+   "text": "Keep the money that keeps your options open, and buy only what you will still value.",
+   "highlight": "keeps your options open",
    "credit": "",
    "model": "deepseek-v4.1-flash:free"
   },
   "mindset": {
-   "date": "2026-12-26",
-   "no": 37,
-   "text": "The view changes when I stop demanding the day be easier.",
-   "highlight": "stop demanding the day",
+   "date": "2026-12-27",
+   "no": 38,
+   "text": "Uncertainty is not the same as danger; I can take the next step without a full map.",
+   "highlight": "without a full map",
    "credit": "",
    "model": "deepseek-v4.1-flash:free"
   },
   "fact": {
-   "date": "2026-12-26",
-   "no": 37,
-   "text": "Sea otters keep favorite rocks in loose skin folds under their arms.",
-   "highlight": "loose skin folds",
+   "date": "2026-12-27",
+   "no": 38,
+   "text": "Babies are born with more bones than adults, many of which later fuse together.",
+   "highlight": "more bones than adults",
    "credit": "",
    "model": "deepseek-v4.1-flash:free"
   },
   "books": {
-   "date": "2026-12-26",
-   "no": 37,
-   "text": "Build rare skills first; passion tends to follow mastery, not precede it.",
-   "highlight": "follow mastery",
-   "credit": "Idea from So Good They Can't Ignore You by Cal Newport",
+   "date": "2026-12-27",
+   "no": 38,
+   "text": "Trauma lives in the body, so healing often requires safe connection and gentle attention to physical sensation.",
+   "highlight": "healing often requires",
+   "credit": "Idea from The Body Keeps the Score by Bessel van der Kolk",
    "model": "deepseek-v4.1-flash:free"
   },
   "stoic": {
-   "date": "2026-12-26",
-   "no": 37,
-   "text": "Choose companions who improve your habits; solitude is better than careless company.",
-   "highlight": "improve your habits",
-   "credit": "After Seneca",
-   "model": "deepseek-v4.1-flash:free"
+   "date": "2026-12-27",
+   "no": 38,
+   "text": "Someone insulted you. Decide what it means before deciding what to do. After Marcus Aurelius.",
+   "highlight": "Decide what it means",
+   "credit": "After Marcus Aurelius",
+   "model": "mimo-v2.6-flash:free"
   }
  },
  "list": [
