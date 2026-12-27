@@ -310,5 +310,13 @@
   "highlight": "more bones than adults",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-28",
+  "no": 39,
+  "text": "Ancient Romans used urine as mouthwash, because ammonia helps whiten teeth.",
+  "highlight": "urine as mouthwash",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

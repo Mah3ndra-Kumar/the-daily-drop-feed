@@ -1,64 +1,64 @@
 {
  "version": 1,
- "date": "2026-12-27",
- "no": 38,
- "generated_at": "2026-12-26T22:20:14+00:00",
+ "date": "2026-12-28",
+ "no": 39,
+ "generated_at": "2026-12-27T22:36:54+00:00",
  "categories": {
   "motivation": {
-   "date": "2026-12-27",
-   "no": 38,
-   "text": "You don't need a perfect morning. Bring your ordinary effort and start where you are.",
-   "highlight": "ordinary effort",
+   "date": "2026-12-28",
+   "no": 39,
+   "text": "The unglamorous hour is still yours to use. Put your hands in it and stay.",
+   "highlight": "unglamorous hour",
    "credit": "",
    "model": "deepseek-v4.1-flash:free"
   },
   "discipline": {
-   "date": "2026-12-27",
-   "no": 38,
-   "text": "Pay the bill before lunch. Small grown-up chores make the afternoon feel like yours.",
-   "highlight": "before lunch",
+   "date": "2026-12-28",
+   "no": 39,
+   "text": "Keep the promise you made this morning, even when evening tries to talk you out of it.",
+   "highlight": "even when evening tries",
    "credit": "",
    "model": "deepseek-v4.1-flash:free"
   },
   "money": {
-   "date": "2026-12-27",
-   "no": 38,
-   "text": "Keep the money that keeps your options open, and buy only what you will still value.",
-   "highlight": "keeps your options open",
+   "date": "2026-12-28",
+   "no": 39,
+   "text": "Savings create the pause; ownership decides what deserves it.",
+   "highlight": "what deserves it",
    "credit": "",
    "model": "deepseek-v4.1-flash:free"
   },
   "mindset": {
-   "date": "2026-12-27",
-   "no": 38,
-   "text": "Uncertainty is not the same as danger; I can take the next step without a full map.",
-   "highlight": "without a full map",
+   "date": "2026-12-28",
+   "no": 39,
+   "text": "When my mind exaggerates the danger, I can answer with a smaller, truer fact.",
+   "highlight": "smaller, truer fact",
    "credit": "",
    "model": "deepseek-v4.1-flash:free"
   },
   "fact": {
-   "date": "2026-12-27",
-   "no": 38,
-   "text": "Babies are born with more bones than adults, many of which later fuse together.",
-   "highlight": "more bones than adults",
+   "date": "2026-12-28",
+   "no": 39,
+   "text": "Ancient Romans used urine as mouthwash, because ammonia helps whiten teeth.",
+   "highlight": "urine as mouthwash",
    "credit": "",
    "model": "deepseek-v4.1-flash:free"
   },
   "books": {
-   "date": "2026-12-27",
-   "no": 38,
-   "text": "Trauma lives in the body, so healing often requires safe connection and gentle attention to physical sensation.",
-   "highlight": "healing often requires",
-   "credit": "Idea from The Body Keeps the Score by Bessel van der Kolk",
+   "date": "2026-12-28",
+   "no": 39,
+   "text": "Great leaders combine fierce professional will with personal humility, putting the organization ahead of ego.",
+   "highlight": "personal humility",
+   "credit": "Idea from Good to Great by Jim Collins",
    "model": "deepseek-v4.1-flash:free"
   },
   "stoic": {
-   "date": "2026-12-27",
-   "no": 38,
-   "text": "Someone insulted you. Decide what it means before deciding what to do. After Marcus Aurelius.",
-   "highlight": "Decide what it means",
-   "credit": "After Marcus Aurelius",
-   "model": "mimo-v2.6-flash:free"
+   "date": "2026-12-28",
+   "no": 39,
+   "text": "A day is a miniature lifetime: start it deliberately, end it cleanly, and do not carry its weight into sleep.",
+   "highlight": "end it cleanly",
+   "credit": "After Seneca",
+   "model": "deepseek-v4.1-flash:free"
   }
  },
  "list": [

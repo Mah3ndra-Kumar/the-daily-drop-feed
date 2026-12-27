@@ -310,5 +310,13 @@
   "highlight": "ordinary effort",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-28",
+  "no": 39,
+  "text": "The unglamorous hour is still yours to use. Put your hands in it and stay.",
+  "highlight": "unglamorous hour",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

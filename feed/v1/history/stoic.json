@@ -310,5 +310,13 @@
   "highlight": "Decide what it means",
   "credit": "After Marcus Aurelius",
   "model": "mimo-v2.6-flash:free"
+ },
+ {
+  "date": "2026-12-28",
+  "no": 39,
+  "text": "A day is a miniature lifetime: start it deliberately, end it cleanly, and do not carry its weight into sleep.",
+  "highlight": "end it cleanly",
+  "credit": "After Seneca",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

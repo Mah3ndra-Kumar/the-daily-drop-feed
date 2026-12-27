@@ -310,5 +310,13 @@
   "highlight": "without a full map",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-28",
+  "no": 39,
+  "text": "When my mind exaggerates the danger, I can answer with a smaller, truer fact.",
+  "highlight": "smaller, truer fact",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

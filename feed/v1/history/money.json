@@ -310,5 +310,13 @@
   "highlight": "keeps your options open",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-28",
+  "no": 39,
+  "text": "Savings create the pause; ownership decides what deserves it.",
+  "highlight": "what deserves it",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]
