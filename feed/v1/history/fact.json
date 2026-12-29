@@ -326,5 +326,13 @@
   "highlight": "tiny holes",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-30",
+  "no": 41,
+  "text": "Honeybees can learn to recognize individual human faces.",
+  "highlight": "recognize individual human faces",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

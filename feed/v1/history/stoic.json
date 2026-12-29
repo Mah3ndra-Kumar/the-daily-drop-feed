@@ -326,5 +326,13 @@
   "highlight": "Master yourself first",
   "credit": "After Epictetus",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-30",
+  "no": 41,
+  "text": "Today's plan will change. Keep your standards fixed and let the schedule bend.",
+  "highlight": "standards fixed",
+  "credit": "After Marcus Aurelius",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

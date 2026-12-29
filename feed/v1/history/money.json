@@ -326,5 +326,13 @@
   "highlight": "survives the morning",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-30",
+  "no": 41,
+  "text": "Saving is a gate, patience the hinge, spending the key, ownership the room you keep.",
+  "highlight": "room you keep",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

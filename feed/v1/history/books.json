@@ -326,5 +326,13 @@
   "highlight": "letting yourself be seen",
   "credit": "Idea from Daring Greatly by Brené Brown",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-30",
+  "no": 41,
+  "text": "A safe city street depends on constant incidental contact among strangers, not on police alone.",
+  "highlight": "constant incidental contact",
+  "credit": "Idea from The Death and Life of Great American Cities by Jane Jacobs",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]
