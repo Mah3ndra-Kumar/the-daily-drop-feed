@@ -318,5 +318,13 @@
   "highlight": "end it cleanly",
   "credit": "After Seneca",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-29",
+  "no": 40,
+  "text": "Master yourself first; then the world's demands lose their authority.",
+  "highlight": "Master yourself first",
+  "credit": "After Epictetus",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

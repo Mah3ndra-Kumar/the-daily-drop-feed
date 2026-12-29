@@ -318,5 +318,13 @@
   "highlight": "urine as mouthwash",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-29",
+  "no": 40,
+  "text": "Ants have no lungs and breathe through tiny holes along their bodies.",
+  "highlight": "tiny holes",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

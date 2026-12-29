@@ -318,5 +318,13 @@
   "highlight": "what deserves it",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-29",
+  "no": 40,
+  "text": "Let the purchase wait overnight; what survives the morning is yours to keep.",
+  "highlight": "survives the morning",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

@@ -318,5 +318,13 @@
   "highlight": "personal humility",
   "credit": "Idea from Good to Great by Jim Collins",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-29",
+  "no": 40,
+  "text": "Real strength includes letting yourself be seen before you know you will be accepted.",
+  "highlight": "letting yourself be seen",
+  "credit": "Idea from Daring Greatly by Brené Brown",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

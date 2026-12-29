@@ -318,5 +318,13 @@
   "highlight": "even when evening tries",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-29",
+  "no": 40,
+  "text": "Start the laundry before you sit down. The chair will keep your place.",
+  "highlight": "before you sit down",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

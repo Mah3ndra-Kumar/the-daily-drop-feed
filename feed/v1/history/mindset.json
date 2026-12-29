@@ -318,5 +318,13 @@
   "highlight": "smaller, truer fact",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-29",
+  "no": 40,
+  "text": "A difficult moment is a place I am passing through, not a place I have to live.",
+  "highlight": "passing through",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]
