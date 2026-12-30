@@ -334,5 +334,13 @@
   "highlight": "gather what still works",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-31",
+  "no": 42,
+  "text": "I can name the hard thing without making myself the problem.",
+  "highlight": "myself the problem",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

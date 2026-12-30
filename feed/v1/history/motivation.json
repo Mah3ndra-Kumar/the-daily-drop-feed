@@ -334,5 +334,13 @@
   "highlight": "place you return to",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-31",
+  "no": 42,
+  "text": "One real attempt is worth more than a perfect intention.",
+  "highlight": "One real attempt",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

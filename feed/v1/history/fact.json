@@ -334,5 +334,13 @@
   "highlight": "recognize individual human faces",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-31",
+  "no": 42,
+  "text": "A starfish can turn its stomach inside out to digest prey outside its body.",
+  "highlight": "stomach inside out",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

@@ -334,5 +334,13 @@
   "highlight": "room you keep",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-31",
+  "no": 42,
+  "text": "Money stays useful when spending must justify itself; ownership is the long answer.",
+  "highlight": "long answer",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

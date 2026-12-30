@@ -334,5 +334,13 @@
   "highlight": "standards fixed",
   "credit": "After Marcus Aurelius",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-31",
+  "no": 42,
+  "text": "Courage is the quiet refusal to let fear dictate today's choices.",
+  "highlight": "quiet refusal",
+  "credit": "After Seneca",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

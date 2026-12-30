@@ -334,5 +334,13 @@
   "highlight": "constant incidental contact",
   "credit": "Idea from The Death and Life of Great American Cities by Jane Jacobs",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2026-12-31",
+  "no": 42,
+  "text": "Flow arrives when challenge matches skill and attention stays fully on the task.",
+  "highlight": "challenge matches skill",
+  "credit": "Idea from Flow by Mihaly Csikszentmihalyi",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]
