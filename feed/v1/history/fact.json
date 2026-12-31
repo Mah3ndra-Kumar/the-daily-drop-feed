@@ -342,5 +342,13 @@
   "highlight": "stomach inside out",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2027-01-01",
+  "no": 43,
+  "text": "Earth's days are slowly getting longer as the Moon drifts away.",
+  "highlight": "slowly getting longer",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

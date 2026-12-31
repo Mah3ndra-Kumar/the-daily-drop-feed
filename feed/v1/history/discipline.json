@@ -342,5 +342,13 @@
   "highlight": "twenty honest minutes",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2027-01-01",
+  "no": 43,
+  "text": "Put the alarm across the room. Your legs will forgive you by the time the coffee is ready.",
+  "highlight": "across the room",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

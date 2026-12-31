@@ -342,5 +342,13 @@
   "highlight": "quiet refusal",
   "credit": "After Seneca",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2027-01-01",
+  "no": 43,
+  "text": "The past is a lesson, not a room; do not move back in.",
+  "highlight": "not a room",
+  "credit": "After Marcus Aurelius",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

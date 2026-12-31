@@ -342,5 +342,13 @@
   "highlight": "long answer",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2027-01-01",
+  "no": 43,
+  "text": "Save before the mood asks and spend after the reason stays; keep the thing that still serves when novelty leaves.",
+  "highlight": "reason stays",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]
