@@ -350,5 +350,13 @@
   "highlight": "reason stays",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2027-01-02",
+  "no": 44,
+  "text": "Money kept without a witness becomes freedom; possessions chosen slowly become yours twice.",
+  "highlight": "become yours twice",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

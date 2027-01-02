@@ -350,5 +350,13 @@
   "highlight": "across the room",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2027-01-02",
+  "no": 44,
+  "text": "Write the first ugly sentence. Discipline rarely looks pretty before noon.",
+  "highlight": "first ugly sentence",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

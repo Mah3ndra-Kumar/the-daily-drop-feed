@@ -350,5 +350,13 @@
   "highlight": "not a room",
   "credit": "After Marcus Aurelius",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2027-01-02",
+  "no": 44,
+  "text": "Begin the morning by asking what you can do well, then do that before the noise arrives.",
+  "highlight": "before the noise arrives",
+  "credit": "After Marcus Aurelius",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

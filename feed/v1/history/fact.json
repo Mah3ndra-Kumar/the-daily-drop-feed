@@ -350,5 +350,13 @@
   "highlight": "slowly getting longer",
   "credit": "",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2027-01-02",
+  "no": 44,
+  "text": "Bananas are slightly radioactive because they contain potassium-40.",
+  "highlight": "slightly radioactive",
+  "credit": "",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]

@@ -350,5 +350,13 @@
   "highlight": "Geography sets the board",
   "credit": "Idea from Prisoners of Geography by Tim Marshall",
   "model": "deepseek-v4.1-flash:free"
+ },
+ {
+  "date": "2027-01-02",
+  "no": 44,
+  "text": "Repair small defects early; neglected cracks invite larger failures.",
+  "highlight": "Repair small defects",
+  "credit": "Idea from The Pragmatic Programmer by Andrew Hunt and David Thomas",
+  "model": "deepseek-v4.1-flash:free"
  }
 ]
